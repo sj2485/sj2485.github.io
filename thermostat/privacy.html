@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thermostat – Privacy policy</title>
+<style>
+  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; color: #1d1d1f; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 28px; }
+  .sub { color: #6e6e73; margin-top: 0; }
+  a { color: #c2410c; }
+</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p class="sub">Thermostat app · last updated December 8, 2026</p>
+
+<p>Thermostat is a personal app for controlling a Nest thermostat. This page explains what it
+does with your information.</p>
+
+<h2>What the app accesses</h2>
+<p>When you sign in with Google and allow access, the app uses Google's Smart Device Management
+API (scope <code>sdm.service</code>) to read your thermostat's name, room, temperature,
+humidity, mode, Eco and fan settings, and to change those settings when you ask it to or when
+your schedule says so. It only sees the devices you switch on during sign-in.</p>
+
+<h2>Where it's stored</h2>
+<ul>
+  <li><strong>On your iPhone:</strong> your Google sign-in token is kept in the iPhone Keychain.
+  Your schedule and app settings are kept on the phone.</li>
+  <li><strong>In your own Google account:</strong> so the schedule runs while your phone is off,
+  the app sends your schedule and sign-in token to a Google Apps Script project that you own
+  and that runs as you. Nobody else can read it.</li>
+</ul>
+
+<h2>What isn't done with it</h2>
+<p>The app has no servers of its own, no analytics, no ads and no tracking. Your information
+isn't sold, shared or sent anywhere except Google's own services listed above.</p>
+<p>Thermostat's use of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Removing access</h2>
+<p>Sign out in the app, or remove "Thermostat" at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+Deleting the app removes everything stored on the phone. In the Apps Script project, running
+<code>resetRunner()</code> or deleting the project removes what's stored there.</p>
+</body>
+</html>
